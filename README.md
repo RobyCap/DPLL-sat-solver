@@ -1,4 +1,4 @@
-# API Project
+# DPLL sat solver
 
 ## Overview
 
